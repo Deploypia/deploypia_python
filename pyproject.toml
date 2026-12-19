@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deploypia-py"
+version = "0.0.1"
+description = "Deploypia Storage SDK for Python: upload, list, delete, move and build resized picture links."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = ["requests>=2.25"]
+
+[project.urls]
+Homepage = "https://docs.deploypia.com"
+Repository = "https://github.com/Deploypia/deploypia_python"
+
+[tool.setuptools]
+packages = ["deploypia", "deploypia.resources", "deploypia.schemas", "deploypia.tests"]
