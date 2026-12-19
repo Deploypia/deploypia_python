@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "deploypia-py"
+name = "deploypia"
 version = "0.0.2"
 description = "Deploypia Storage SDK for Python: upload, list, delete, move and build resized picture links."
 readme = "README.md"

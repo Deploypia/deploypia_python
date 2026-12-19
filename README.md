@@ -23,7 +23,7 @@ Make an API key in the Deploypia dashboard under Settings, Account keys. It need
 ## Installation
 
 ```bash
-pip install deploypia-py
+pip install deploypia
 ```
 
 ## Quick Start
